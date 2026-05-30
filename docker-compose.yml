@@ -1,0 +1,39 @@
+version: "3.9"
+
+services:
+  jpbc-mcp-server:
+    build:
+      context: ./jpbc-mcp-server
+      dockerfile: Dockerfile
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - DB_PATH=/app/storage/sessions.db
+      - FRONTEND_ORIGIN=http://localhost:5173
+      - JPBC_MCP_SERVER_PATH=/app/mcp-server.jar
+    volumes:
+      - backend_storage:/app/storage
+      - ./jpbc-mcp-server/target/mcp-server.jar:/app/mcp-server.jar:ro
+    depends_on:
+      - jpbc-mcp-server
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  backend_storage:

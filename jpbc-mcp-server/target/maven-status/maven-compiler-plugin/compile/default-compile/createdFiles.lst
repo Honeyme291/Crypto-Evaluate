@@ -1,0 +1,12 @@
+com\pbc\mcp\core\TimingTracker.class
+com\pbc\mcp\tools\InitPairingTool.class
+com\pbc\mcp\tools\GroupOpsTool.class
+com\pbc\mcp\tools\PairingComputeTool.class
+com\pbc\mcp\tools\TimingTool.class
+com\pbc\mcp\tools\HashToGroupTool.class
+com\pbc\mcp\McpServer.class
+com\pbc\mcp\core\PairingManager$PairingContext.class
+com\pbc\mcp\core\PairingManager.class
+com\pbc\mcp\tools\ElementUtilsTool.class
+com\pbc\mcp\tools\GroupOpsTool$BinaryOp.class
+com\pbc\mcp\tools\RandomElementTool.class

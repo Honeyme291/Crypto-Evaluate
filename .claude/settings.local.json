@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(curl -sL \"https://repo.maven.apache.org/maven2/io/modelcontextprotocol/mcp/0.9.0/mcp-0.9.0.pom\" -o /tmp/mcp-check.pom)",
+      "Read(//tmp/**)",
+      "Bash(curl -sL \"https://repo.maven.apache.org/maven2/io/modelcontextprotocol/\")",
+      "Bash(curl -sL \"https://repo.maven.apache.org/maven2/io/modelcontextprotocol/sdk/\")",
+      "Bash(mvn package *)",
+      "Bash(java -version)",
+      "Bash(where java *)",
+      "Bash(\"E:/java/bin/java\" -version)",
+      "Read(//e/java/bin/**)",
+      "Read(//c/Program Files/Java/**)",
+      "Read(//c/Program Files/Eclipse Adoptium/**)",
+      "Read(//c/Program Files/Microsoft/**)",
+      "Bash(curl -s http://localhost:8000/api/sessions/)",
+      "Bash(jar tf *)",
+      "Bash(javap -cp \"jars/jpbc-plaf-2.0.0.jar;jars/jpbc-api-2.0.0.jar\" it.unisa.dia.gas.plaf.jpbc.pairing.a1.TypeA1CurveGenerator)",
+      "Bash(javap -cp \"jars/jpbc-plaf-2.0.0.jar;jars/jpbc-api-2.0.0.jar\" it.unisa.dia.gas.plaf.jpbc.pairing.e.TypeECurveGenerator)",
+      "Bash(javap -cp \"jars/jpbc-plaf-2.0.0.jar;jars/jpbc-api-2.0.0.jar\" it.unisa.dia.gas.plaf.jpbc.pairing.f.TypeFCurveGenerator)",
+      "Bash(where mvn *)",
+      "Bash(JAVA_HOME=\"C:/Program Files/Eclipse Adoptium/jdk-17.0.19.10-hotspot\" /e/maven/apache-maven-3.9.16-bin/apache-maven-3.9.16/bin/mvn package -q)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}
